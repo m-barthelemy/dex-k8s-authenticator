@@ -15,7 +15,7 @@ RUN make build
 
 
 # Docker hardened image
-FROM dhi.io/alpine-base:3.23-dev
+FROM dhi.io/alpine-base:3.24-dev
 
 # Dex connectors, such as GitHub and Google logins require root certificates.
 # Proper installations should manage those certificates, but it's a bad user
